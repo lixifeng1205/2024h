@@ -1,0 +1,23 @@
+# Keil编译生成文件
+Objects/
+Listings/
+DebugConfig/
+
+# 临时文件
+tmp/
+
+# Keil用户配置
+*.uvguix.*
+*.uvoptx
+
+# 编译输出
+*.axf
+*.o
+*.d
+*.crf
+*.lst
+*.map
+
+# Windows文件
+Thumbs.db
+Desktop.ini
